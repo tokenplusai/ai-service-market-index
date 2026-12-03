@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-12-03",
+  "updated_at": "2026-12-03 08:33 (UTC+8)",
+  "content_hash": "init_placeholder",
+  "threshold_min_shops": 8,
+  "summary": {
+    "total_groups": 0,
+    "total_active_offers": 0
+  },
+  "by_ecosystem": [],
+  "by_product_type": [],
+  "by_agent": []
+}
