@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "snapshot_date": "2026-12-03",
-  "updated_at": "2026-12-03 17:25 (UTC+8)",
-  "content_hash": "eaefd8a991d190db",
+  "updated_at": "2026-12-03 17:47 (UTC+8)",
+  "content_hash": "f196be624cefab2b",
   "threshold_min_shops": 8,
   "summary": {
-    "total_groups": 142,
-    "total_active_offers": 1869
+    "total_groups": 146,
+    "total_active_offers": 1932
   },
   "by_ecosystem": [
     {
@@ -23,26 +23,26 @@
       "group_count": 72,
       "items": [
         {
+          "title": "谷歌成品Plus（质保首登）- UPI",
+          "shop_count": 29,
+          "offer_count": 29,
+          "platform_count": 1,
+          "min_price_cny": 21.5,
+          "max_price_cny": 29.4,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 4208,
+          "primary_feature": "ChatGPT Plus"
+        },
+        {
           "title": "【官方充值】Codex Plus [菲区] CDK 质保订阅30天",
-          "shop_count": 26,
-          "offer_count": 34,
+          "shop_count": 27,
+          "offer_count": 36,
           "platform_count": 1,
           "min_price_cny": 108,
           "max_price_cny": 159.84,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 5071,
+          "finite_stock_sum": 5054,
           "primary_feature": "ChatGPT Plus"
-        },
-        {
-          "title": "【10Xteam二车  20点20踢】质保炸车1个小时 ，不质保封号，不保证具体额度和降智，重试断连",
-          "shop_count": 25,
-          "offer_count": 25,
-          "platform_count": 1,
-          "min_price_cny": 18,
-          "max_price_cny": 30,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 344,
-          "primary_feature": "ChatGPT Business Team"
         },
         {
           "title": "【Ch-at Free号】已绑手机+微软邮箱可接马 美国家宽|带2FA｜Codex/网页双用|支持5.6-Terra",
@@ -52,7 +52,7 @@
           "min_price_cny": 0.65,
           "max_price_cny": 2.6,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 6895,
+          "finite_stock_sum": 6818,
           "primary_feature": "ChatGPT Free"
         },
         {
@@ -63,7 +63,7 @@
           "min_price_cny": 9.98,
           "max_price_cny": 267.3,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 1132,
+          "finite_stock_sum": 1105,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -74,8 +74,19 @@
           "min_price_cny": 14.4,
           "max_price_cny": 34,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 224,
+          "finite_stock_sum": 218,
           "primary_feature": "ChatGPT Plus"
+        },
+        {
+          "title": "头车 23点踢人 10xteam gm邮箱",
+          "shop_count": 21,
+          "offer_count": 30,
+          "platform_count": 1,
+          "min_price_cny": 39,
+          "max_price_cny": 58.5,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 237,
+          "primary_feature": "ChatGPT Business Team"
         },
         {
           "title": "PLUS成品号-iCloud/Gmail邮箱-质保12小时内首登-带2FA认证-稳定性可靠-未接马",
@@ -85,40 +96,40 @@
           "min_price_cny": 31,
           "max_price_cny": 67.2,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 312,
+          "finite_stock_sum": 362,
           "primary_feature": "ChatGPT Plus"
         },
         {
           "title": "🚀🚀🚀【仅反代无账密】 codex PLUS/Team2X 已接马 仅提供sub2/cpa格式下载【请看商品简介】",
-          "shop_count": 20,
-          "offer_count": 20,
+          "shop_count": 19,
+          "offer_count": 19,
           "platform_count": 1,
           "min_price_cny": 6.63,
-          "max_price_cny": 19,
+          "max_price_cny": 20,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 6267,
+          "finite_stock_sum": 5782,
           "primary_feature": "ChatGPT Business Team"
         },
         {
-          "title": "新车第二轮 10x team 3日20点踢 谷歌邮箱 给账号密码 炸车质保下单后1h",
-          "shop_count": 18,
-          "offer_count": 18,
+          "title": "9席位二轮 G歌5x team，12.3 22点左右弹性t 默认口水车",
+          "shop_count": 19,
+          "offer_count": 19,
           "platform_count": 1,
-          "min_price_cny": 20,
+          "min_price_cny": 16.5,
           "max_price_cny": 30,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 69,
+          "finite_stock_sum": 661,
           "primary_feature": "ChatGPT Business Team"
         },
         {
           "title": "[稳] Plus成品号 越南实卡 一卡一绑 谷歌邮箱 未接马 质保首登",
-          "shop_count": 18,
-          "offer_count": 18,
+          "shop_count": 19,
+          "offer_count": 19,
           "platform_count": 1,
           "min_price_cny": 30,
           "max_price_cny": 45,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 128,
+          "finite_stock_sum": 720,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -129,7 +140,7 @@
           "min_price_cny": 60,
           "max_price_cny": 100,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 393,
+          "finite_stock_sum": 317,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -140,8 +151,19 @@
           "min_price_cny": 9.5,
           "max_price_cny": 16.2,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 1798,
+          "finite_stock_sum": 1790,
           "primary_feature": "ChatGPT Plus"
+        },
+        {
+          "title": "【菲区】卡充Codex Pro 20x （$200） CDK 官网正规充值",
+          "shop_count": 17,
+          "offer_count": 17,
+          "platform_count": 1,
+          "min_price_cny": 1000,
+          "max_price_cny": 1200,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 170,
+          "primary_feature": "ChatGPT Pro20x"
         },
         {
           "title": "iCloud邮箱Plus独享成品号|未接马|质保1小时内首登",
@@ -151,30 +173,8 @@
           "min_price_cny": 16.5,
           "max_price_cny": 21,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 107,
+          "finite_stock_sum": 87,
           "primary_feature": "ChatGPT Plus"
-        },
-        {
-          "title": "谷歌成品Plus（质保首登）- UPI",
-          "shop_count": 16,
-          "offer_count": 16,
-          "platform_count": 1,
-          "min_price_cny": 21.5,
-          "max_price_cny": 29.4,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 2313,
-          "primary_feature": "ChatGPT Plus"
-        },
-        {
-          "title": "【菲区】卡充Codex Pro 20x （$200） CDK 官网正规充值",
-          "shop_count": 16,
-          "offer_count": 16,
-          "platform_count": 1,
-          "min_price_cny": 1000,
-          "max_price_cny": 1200,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 160,
-          "primary_feature": "ChatGPT Pro20x"
         },
         {
           "title": "【Ch-at Free号】已绑手机带RT 邮箱可接马 美国家宽|带2FA｜Codex/网页双用|支持5.6-Terra",
@@ -184,7 +184,7 @@
           "min_price_cny": 0.65,
           "max_price_cny": 3.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 2010,
+          "finite_stock_sum": 2005,
           "primary_feature": "ChatGPT Free"
         },
         {
@@ -195,22 +195,11 @@
           "min_price_cny": 15.5,
           "max_price_cny": 29.85,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 66,
+          "finite_stock_sum": 93,
           "primary_feature": "ChatGPT Plus"
         },
         {
-          "title": "Gmail 成品 Plus（质保首登）- UPI",
-          "shop_count": 15,
-          "offer_count": 15,
-          "platform_count": 1,
-          "min_price_cny": 23.1,
-          "max_price_cny": 30.5,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 1607,
-          "primary_feature": "ChatGPT Plus"
-        },
-        {
-          "title": "OpenAI  Pro200刀正价充值【菲律宾渠道】【支持充值，升级和提前续费】【质保一个月】【可开票】",
+          "title": "OpenAI Pro200刀正价充值【菲律宾渠道】【支持充值，升级和提前续费】【质保一个月】【可开票】",
           "shop_count": 15,
           "offer_count": 15,
           "platform_count": 1,
@@ -221,14 +210,25 @@
           "primary_feature": "ChatGPT Pro20x"
         },
         {
-          "title": "【自营】已接马 Plus  质保2小时 | 独享成品号 | 家宽手搓 | 可自动401找回 | 带RT | 仅反代使用",
+          "title": "真头车质保15分钟降智 晚上23点踢 10xteam【不保降智gm邮箱700-1000刀】",
+          "shop_count": 14,
+          "offer_count": 20,
+          "platform_count": 1,
+          "min_price_cny": 39,
+          "max_price_cny": 49,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 49,
+          "primary_feature": "ChatGPT Business Team"
+        },
+        {
+          "title": "【自营】已接马 Plus 质保2小时 | 独享成品号 | 家宽手搓 | 可自动401找回 | 带RT | 仅反代使用",
           "shop_count": 14,
           "offer_count": 15,
           "platform_count": 1,
           "min_price_cny": 10.59,
           "max_price_cny": 16.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 569,
+          "finite_stock_sum": 567,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -239,7 +239,7 @@
           "min_price_cny": 0.39,
           "max_price_cny": 2.4,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 25388,
+          "finite_stock_sum": 25384,
           "primary_feature": "ChatGPT Business Team"
         },
         {
@@ -250,19 +250,8 @@
           "min_price_cny": 9.95,
           "max_price_cny": 19.75,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 114,
+          "finite_stock_sum": 101,
           "primary_feature": "ChatGPT Plus"
-        },
-        {
-          "title": "9席位二轮 G歌5x team，12.3 22点左右弹性t 默认口水车",
-          "shop_count": 14,
-          "offer_count": 14,
-          "platform_count": 1,
-          "min_price_cny": 20,
-          "max_price_cny": 30,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 496,
-          "primary_feature": "ChatGPT Business Team"
         },
         {
           "title": "已接马-域名邮箱-PLUS成品号-质保一小时内首登-带2FA认证-已接马可网页可直接登录codex免验证",
@@ -272,7 +261,7 @@
           "min_price_cny": 27,
           "max_price_cny": 32.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 47,
+          "finite_stock_sum": 42,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -283,7 +272,7 @@
           "min_price_cny": 59,
           "max_price_cny": 75,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 314,
+          "finite_stock_sum": 276,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -294,30 +283,8 @@
           "min_price_cny": 65,
           "max_price_cny": 102,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 252,
+          "finite_stock_sum": 237,
           "primary_feature": "ChatGPT Plus"
-        },
-        {
-          "title": "真头车质保15分钟降智 晚上23点踢  10xteam【不保降智gm邮箱700-1000刀】",
-          "shop_count": 13,
-          "offer_count": 17,
-          "platform_count": 1,
-          "min_price_cny": 39,
-          "max_price_cny": 49,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 61,
-          "primary_feature": "ChatGPT Business Team"
-        },
-        {
-          "title": "五席位team母号｜成品号 | 质保首登",
-          "shop_count": 13,
-          "offer_count": 16,
-          "platform_count": 1,
-          "min_price_cny": 30,
-          "max_price_cny": 40,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 204,
-          "primary_feature": "ChatGPT Business Team"
         },
         {
           "title": "Team 5x 真头车｜不踢不拉｜发账密2fa ｜极品gmail邮箱｜不保降智限流｜额度500-1000刀",
@@ -327,7 +294,7 @@
           "min_price_cny": 61,
           "max_price_cny": 70,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 47,
+          "finite_stock_sum": 44,
           "primary_feature": "ChatGPT Business Team"
         },
         {
@@ -338,8 +305,19 @@
           "min_price_cny": 118,
           "max_price_cny": 135.3,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 12221,
+          "finite_stock_sum": 12190,
           "primary_feature": "ChatGPT Plus"
+        },
+        {
+          "title": "G+p·t Free 成品号全格式 Outlook邮箱｜已接马｜可刷新 RT｜支持codex 反代",
+          "shop_count": 13,
+          "offer_count": 13,
+          "platform_count": 1,
+          "min_price_cny": 0.98,
+          "max_price_cny": 5.88,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 95,
+          "primary_feature": "ChatGPT Free"
         },
         {
           "title": "Team10X【速刷多轮车🚗】【gmail邮箱 500-1000刀】到17点",
@@ -360,7 +338,7 @@
           "min_price_cny": 15.8,
           "max_price_cny": 28.56,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 193,
+          "finite_stock_sum": 187,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -371,7 +349,7 @@
           "min_price_cny": 30.2,
           "max_price_cny": 37.46,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 59,
+          "finite_stock_sum": 54,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -382,7 +360,7 @@
           "min_price_cny": 33,
           "max_price_cny": 44.16,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 29,
+          "finite_stock_sum": 37,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -393,8 +371,19 @@
           "min_price_cny": 47.19,
           "max_price_cny": 62.9,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 155,
+          "finite_stock_sum": 145,
           "primary_feature": "ChatGPT Plus"
+        },
+        {
+          "title": "【官方充值】Codex 500额度 非Api",
+          "shop_count": 13,
+          "offer_count": 13,
+          "platform_count": 3,
+          "min_price_cny": 142,
+          "max_price_cny": 175,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 328,
+          "primary_feature": "ChatGPT Pro 500"
         },
         {
           "title": "G Free| icloud+2FA+RT| 已接马|可用codex",
@@ -408,15 +397,15 @@
           "primary_feature": "ChatGPT Free"
         },
         {
-          "title": "G+p·t Free 成品号全格式 \tOutlook邮箱｜已接马｜可刷新 RT｜支持codex 反代",
+          "title": "iCloud邮箱|已接马|Plus独享成品号|质保1小时内首登| 宽限期老号，随机带1-4张重置卡",
           "shop_count": 12,
           "offer_count": 12,
           "platform_count": 1,
-          "min_price_cny": 0.98,
-          "max_price_cny": 5.88,
+          "min_price_cny": 9.9,
+          "max_price_cny": 15.6,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 94,
-          "primary_feature": "ChatGPT Free"
+          "finite_stock_sum": 916,
+          "primary_feature": "ChatGPT Plus"
         },
         {
           "title": "【源头质保一天】plus质保一天实卡渠道邮箱----密码一-2fa",
@@ -426,7 +415,7 @@
           "min_price_cny": 30,
           "max_price_cny": 34,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 104,
+          "finite_stock_sum": 127,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -441,15 +430,15 @@
           "primary_feature": "ChatGPT Plus"
         },
         {
-          "title": "【官方充值】Codex 500额度 非Api",
-          "shop_count": 12,
-          "offer_count": 12,
-          "platform_count": 3,
-          "min_price_cny": 142,
-          "max_price_cny": 175,
+          "title": "【头车长效】10Xteam 新上 珍稀版 大概率有重置 额度基本在500-1000刀左右 不轮转不踢人",
+          "shop_count": 11,
+          "offer_count": 24,
+          "platform_count": 1,
+          "min_price_cny": 55,
+          "max_price_cny": 166.64,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 289,
-          "primary_feature": "ChatGPT Pro 500"
+          "finite_stock_sum": 100,
+          "primary_feature": "ChatGPT Business Team"
         },
         {
           "title": "Codex Team 月权益【车位】（正规车位）【可与plus并存，缓解额度不够用问题】（质保订阅 30 天）",
@@ -463,17 +452,6 @@
           "primary_feature": "ChatGPT Business Team"
         },
         {
-          "title": "iCloud邮箱|已接马|Plus独享成品号|质保1小时内首登| 宽限期老号，随机带1-4张重置卡",
-          "shop_count": 11,
-          "offer_count": 11,
-          "platform_count": 1,
-          "min_price_cny": 9.9,
-          "max_price_cny": 15.6,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 903,
-          "primary_feature": "ChatGPT Plus"
-        },
-        {
           "title": "gmail非日抛【plus】超稳，质保1天，已接🐎",
           "shop_count": 11,
           "offer_count": 11,
@@ -481,8 +459,30 @@
           "min_price_cny": 24.5,
           "max_price_cny": 35.62,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 1850,
+          "finite_stock_sum": 1812,
           "primary_feature": "ChatGPT Plus"
+        },
+        {
+          "title": "Team 10X | 长效非轮转🚗 |用到空间炸 | G邮箱 | 账密+2FA | 质保2H",
+          "shop_count": 11,
+          "offer_count": 11,
+          "platform_count": 1,
+          "min_price_cny": 36.94,
+          "max_price_cny": 45,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 125,
+          "primary_feature": "ChatGPT Business Team"
+        },
+        {
+          "title": "长效Team标准账号平替plus | 已接马 | 发账密2FA | 质保25天",
+          "shop_count": 11,
+          "offer_count": 11,
+          "platform_count": 1,
+          "min_price_cny": 40,
+          "max_price_cny": 60,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 37,
+          "primary_feature": "ChatGPT Business Team"
         },
         {
           "title": "【质保28天】G plus 稳定号质保28天【东南亚 实卡渠道】",
@@ -492,7 +492,7 @@
           "min_price_cny": 60,
           "max_price_cny": 105,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 149,
+          "finite_stock_sum": 136,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -514,7 +514,7 @@
           "min_price_cny": 19,
           "max_price_cny": 24.7,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 478,
+          "finite_stock_sum": 470,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -526,17 +526,6 @@
           "max_price_cny": 50,
           "has_unlimited_stock": false,
           "finite_stock_sum": 21,
-          "primary_feature": "ChatGPT Business Team"
-        },
-        {
-          "title": "长效Team标准账号平替plus | 已接马 | 发账密2FA | 质保25天",
-          "shop_count": 10,
-          "offer_count": 10,
-          "platform_count": 1,
-          "min_price_cny": 40,
-          "max_price_cny": 50.23,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 43,
           "primary_feature": "ChatGPT Business Team"
         },
         {
@@ -580,7 +569,7 @@
           "min_price_cny": 71.5,
           "max_price_cny": 81,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 666,
+          "finite_stock_sum": 655,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -591,7 +580,7 @@
           "min_price_cny": 114,
           "max_price_cny": 146.9,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 2619,
+          "finite_stock_sum": 2585,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -602,30 +591,8 @@
           "min_price_cny": 619.5,
           "max_price_cny": 650,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 1061,
+          "finite_stock_sum": 1060,
           "primary_feature": "ChatGPT Pro5x"
-        },
-        {
-          "title": "【头车长效】10Xteam 新上 珍稀版 大概率有重置 额度基本在500-1000刀左右 不轮转不踢人",
-          "shop_count": 9,
-          "offer_count": 21,
-          "platform_count": 1,
-          "min_price_cny": 55,
-          "max_price_cny": 166.64,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 84,
-          "primary_feature": "ChatGPT Business Team"
-        },
-        {
-          "title": "精品新开plus-未接🐎-账密2FA--质保30分钟首登",
-          "shop_count": 9,
-          "offer_count": 9,
-          "platform_count": 1,
-          "min_price_cny": 13,
-          "max_price_cny": 21,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 27,
-          "primary_feature": "ChatGPT Plus"
         },
         {
           "title": "【质保24小时】独享plus会员 | 当天新搓 | 直卡渠道",
@@ -639,17 +606,6 @@
           "primary_feature": "ChatGPT Plus"
         },
         {
-          "title": "Team 10X | 长效非轮转🚗 |用到空间炸 | G邮箱 | 账密+2FA | 质保2H",
-          "shop_count": 9,
-          "offer_count": 9,
-          "platform_count": 1,
-          "min_price_cny": 36.94,
-          "max_price_cny": 45,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 79,
-          "primary_feature": "ChatGPT Business Team"
-        },
-        {
           "title": "【质保30天订阅】OpenAI Plus半价代充独享成品【支持续费，升级，换绑】【半成品，看说明】",
           "shop_count": 9,
           "offer_count": 9,
@@ -657,7 +613,7 @@
           "min_price_cny": 64.9,
           "max_price_cny": 79,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 490,
+          "finite_stock_sum": 480,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -668,7 +624,7 @@
           "min_price_cny": 66,
           "max_price_cny": 80,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 80,
+          "finite_stock_sum": 74,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -679,7 +635,7 @@
           "min_price_cny": 70,
           "max_price_cny": 90,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 44,
+          "finite_stock_sum": 40,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -701,7 +657,7 @@
           "min_price_cny": 660,
           "max_price_cny": 704,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 1539,
+          "finite_stock_sum": 1536,
           "primary_feature": "ChatGPT Pro5x"
         },
         {
@@ -723,8 +679,19 @@
           "min_price_cny": 0.15,
           "max_price_cny": 1.35,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 5180,
+          "finite_stock_sum": 5140,
           "primary_feature": "ChatGPT Free"
+        },
+        {
+          "title": "五席位team母号｜成品号 | 质保首登",
+          "shop_count": 8,
+          "offer_count": 9,
+          "platform_count": 1,
+          "min_price_cny": 30,
+          "max_price_cny": 40,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 121,
+          "primary_feature": "ChatGPT Business Team"
         },
         {
           "title": "G PRO 5x正规代充【美区ios渠道】 100刀",
@@ -760,6 +727,39 @@
           "primary_feature": "ChatGPT Free"
         },
         {
+          "title": "Notion Business 商业版｜3个月订阅激活链接 | 可使用Opus 5.5 |",
+          "shop_count": 8,
+          "offer_count": 8,
+          "platform_count": 2,
+          "min_price_cny": 5.5,
+          "max_price_cny": 25,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 140,
+          "primary_feature": "ChatGPT Business Team"
+        },
+        {
+          "title": "🚀源头直出🚀Plus 精品号【纯手搓】个人适用IC邮箱 未接🐴 当日新产 账密2FA格式。质保一小时",
+          "shop_count": 8,
+          "offer_count": 8,
+          "platform_count": 1,
+          "min_price_cny": 11,
+          "max_price_cny": 16,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 634,
+          "primary_feature": "ChatGPT Plus"
+        },
+        {
+          "title": "精品plus-未接🐎-ic邮箱账密2FA--质保30分钟首登",
+          "shop_count": 8,
+          "offer_count": 8,
+          "platform_count": 1,
+          "min_price_cny": 13,
+          "max_price_cny": 21,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 24,
+          "primary_feature": "ChatGPT Plus"
+        },
+        {
           "title": "【美卡渠道】Plus独享成品账号纯手工|质保首登|Codex已接· 美国实马|账密+2fa+邮箱链接 招代理",
           "shop_count": 8,
           "offer_count": 8,
@@ -767,7 +767,7 @@
           "min_price_cny": 21,
           "max_price_cny": 25.2,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 759,
+          "finite_stock_sum": 750,
           "primary_feature": "ChatGPT Plus"
         },
         {
@@ -778,19 +778,19 @@
           "min_price_cny": 23.8,
           "max_price_cny": 47.06,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 141,
+          "finite_stock_sum": 136,
           "primary_feature": "ChatGPT Plus"
         },
         {
-          "title": "【杀号未死-质保1天】【已接马-IC邮箱】【精品Plus】家宽注册",
+          "title": "Team 5x｜纯二车🚗｜21点踢 ｜2fa-G邮箱｜质保首登1H",
           "shop_count": 8,
           "offer_count": 8,
           "platform_count": 1,
-          "min_price_cny": 26.5,
-          "max_price_cny": 35.5,
+          "min_price_cny": 25.3,
+          "max_price_cny": 34.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 144,
-          "primary_feature": "ChatGPT Plus"
+          "finite_stock_sum": 25,
+          "primary_feature": "ChatGPT Business Team"
         },
         {
           "title": "谷歌邮箱-PLUS-稳定成品-非日抛-已接马-可网页可直接登录codex免验证",
@@ -811,7 +811,7 @@
           "min_price_cny": 112,
           "max_price_cny": 128,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 3875,
+          "finite_stock_sum": 3872,
           "primary_feature": "ChatGPT Plus"
         }
       ]
@@ -820,7 +820,7 @@
       "key": "claude",
       "name": "Claude系列",
       "attr_code": "attr_stard_claude",
-      "group_count": 8,
+      "group_count": 9,
       "items": [
         {
           "title": "Claude 20X【质保订阅】（IOS 渠道正价代充）",
@@ -863,7 +863,7 @@
           "min_price_cny": 250.7,
           "max_price_cny": 319.78,
           "has_unlimited_stock": true,
-          "finite_stock_sum": 9550,
+          "finite_stock_sum": 9549,
           "primary_feature": "Claude Pro"
         },
         {
@@ -878,6 +878,17 @@
           "primary_feature": "Claude Free"
         },
         {
+          "title": "Claude 成品 free cc普号注册号（教育谷歌）",
+          "shop_count": 9,
+          "offer_count": 9,
+          "platform_count": 1,
+          "min_price_cny": 3.36,
+          "max_price_cny": 13.08,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 492,
+          "primary_feature": "Claude Free"
+        },
+        {
           "title": "【禁止秒拍】【美区IOS】CLAUDE Pro 官方充值（月卡） (卡密可囤)",
           "shop_count": 9,
           "offer_count": 9,
@@ -885,7 +896,7 @@
           "min_price_cny": 159.5,
           "max_price_cny": 195,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 72,
+          "finite_stock_sum": 68,
           "primary_feature": "Claude Pro"
         },
         {
@@ -900,15 +911,15 @@
           "primary_feature": "Claude Max 5x"
         },
         {
-          "title": "Claude 成品 free cc普号注册号（教育谷歌）",
+          "title": "🥨Claude 6.25X【质保订阅】封号不保（母号被封/被退也不保）",
           "shop_count": 8,
           "offer_count": 8,
-          "platform_count": 1,
-          "min_price_cny": 3.36,
-          "max_price_cny": 13.08,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 393,
-          "primary_feature": "Claude Free"
+          "platform_count": 2,
+          "min_price_cny": 1139,
+          "max_price_cny": 1329,
+          "has_unlimited_stock": true,
+          "finite_stock_sum": 132,
+          "primary_feature": "Claude Pro Team"
         }
       ]
     },
@@ -919,25 +930,25 @@
       "group_count": 9,
       "items": [
         {
-          "title": "随机地区|不足三个月或者更低|gemini pro  协议开通不质保订阅",
+          "title": "随机地区|不足三个月或者更低|gemini pro 协议开通不质保订阅",
           "shop_count": 26,
           "offer_count": 27,
           "platform_count": 1,
           "min_price_cny": 26,
           "max_price_cny": 47.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 978,
+          "finite_stock_sum": 780,
           "primary_feature": "Gemini Pro"
         },
         {
           "title": "Gemini pro CDK 3个月（存在掉订阅风险）（只保证开通催进度的不售后哦）",
-          "shop_count": 15,
-          "offer_count": 15,
+          "shop_count": 16,
+          "offer_count": 16,
           "platform_count": 1,
           "min_price_cny": 7,
-          "max_price_cny": 15,
+          "max_price_cny": 18,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 4340,
+          "finite_stock_sum": 4500,
           "primary_feature": "Gemini Pro"
         },
         {
@@ -948,7 +959,7 @@
           "min_price_cny": 7,
           "max_price_cny": 17,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 10806,
+          "finite_stock_sum": 10686,
           "primary_feature": "Gemini Pro"
         },
         {
@@ -970,29 +981,29 @@
           "min_price_cny": 159,
           "max_price_cny": 186,
           "has_unlimited_stock": true,
-          "finite_stock_sum": 5145,
+          "finite_stock_sum": 5143,
           "primary_feature": "Gemini Ultra 5x"
         },
         {
-          "title": "3个月 Gemini Ai Pro会员代订阅代充值  1次 包含订阅绑卡全套流程（掉订阅无质保，介意勿下单）",
+          "title": "3个月 Gemini Ai Pro会员代订阅代充值 1次 包含订阅绑卡全套流程（掉订阅无质保，介意勿下单）",
           "shop_count": 10,
           "offer_count": 10,
           "platform_count": 1,
           "min_price_cny": 6.5,
           "max_price_cny": 16,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 16394,
+          "finite_stock_sum": 15682,
           "primary_feature": "Gemini Pro"
         },
         {
-          "title": "Gemini Pro  3个月会员自动开通CDK 包绑卡订阅 1次",
+          "title": "Gemini Pro 3个月会员自动开通CDK 包绑卡订阅 1次",
           "shop_count": 10,
           "offer_count": 10,
           "platform_count": 1,
           "min_price_cny": 11,
           "max_price_cny": 16,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 59418,
+          "finite_stock_sum": 59082,
           "primary_feature": "Gemini Pro"
         },
         {
@@ -1003,7 +1014,7 @@
           "min_price_cny": 367.5,
           "max_price_cny": 450,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 59,
+          "finite_stock_sum": 50,
           "primary_feature": "Gemini Ultra 5x"
         },
         {
@@ -1014,7 +1025,7 @@
           "min_price_cny": 12,
           "max_price_cny": 30,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 360,
+          "finite_stock_sum": 387,
           "primary_feature": "Gemini Pro"
         }
       ]
@@ -1044,9 +1055,20 @@
       "name": "成品号",
       "attr_code": "attr_delivery_format",
       "opt_code": "opt_delivery_upass",
-      "group_count": 33,
+      "group_count": 32,
       "min_price_cny": 0.8,
       "items": [
+        {
+          "title": "谷歌成品Plus（质保首登）- UPI",
+          "shop_count": 29,
+          "offer_count": 29,
+          "platform_count": 1,
+          "min_price_cny": 21.5,
+          "max_price_cny": 29.4,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 4208,
+          "primary_feature": "成品号"
+        },
         {
           "title": "新日期-【upi渠道】Plus独享质保首登成品号-未接马",
           "shop_count": 24,
@@ -1055,7 +1077,7 @@
           "min_price_cny": 9.98,
           "max_price_cny": 267.3,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 1132,
+          "finite_stock_sum": 1105,
           "primary_feature": "成品号"
         },
         {
@@ -1066,7 +1088,7 @@
           "min_price_cny": 14.4,
           "max_price_cny": 34,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 224,
+          "finite_stock_sum": 218,
           "primary_feature": "成品号"
         },
         {
@@ -1077,18 +1099,29 @@
           "min_price_cny": 31,
           "max_price_cny": 67.2,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 312,
+          "finite_stock_sum": 362,
+          "primary_feature": "成品号"
+        },
+        {
+          "title": "谷歌成品Plus（质保1天）- GooglePay",
+          "shop_count": 20,
+          "offer_count": 20,
+          "platform_count": 1,
+          "min_price_cny": 25.5,
+          "max_price_cny": 38.5,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 3086,
           "primary_feature": "成品号"
         },
         {
           "title": "[稳] Plus成品号 越南实卡 一卡一绑 谷歌邮箱 未接马 质保首登",
-          "shop_count": 18,
-          "offer_count": 18,
+          "shop_count": 19,
+          "offer_count": 19,
           "platform_count": 1,
           "min_price_cny": 30,
           "max_price_cny": 45,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 128,
+          "finite_stock_sum": 720,
           "primary_feature": "成品号"
         },
         {
@@ -1099,51 +1132,18 @@
           "min_price_cny": 16.5,
           "max_price_cny": 21,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 107,
+          "finite_stock_sum": 87,
           "primary_feature": "成品号"
         },
         {
-          "title": "谷歌成品Plus（质保首登）- UPI",
-          "shop_count": 16,
-          "offer_count": 16,
-          "platform_count": 1,
-          "min_price_cny": 21.5,
-          "max_price_cny": 29.4,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 2313,
-          "primary_feature": "成品号"
-        },
-        {
-          "title": "Gmail 成品 Plus（质保首登）- UPI",
-          "shop_count": 15,
-          "offer_count": 15,
-          "platform_count": 1,
-          "min_price_cny": 23.1,
-          "max_price_cny": 30.5,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 1607,
-          "primary_feature": "成品号"
-        },
-        {
-          "title": "Gmail 成品 Plus（质保1天）- GooglePay",
-          "shop_count": 15,
-          "offer_count": 15,
-          "platform_count": 1,
-          "min_price_cny": 29.5,
-          "max_price_cny": 52.5,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 2347,
-          "primary_feature": "成品号"
-        },
-        {
-          "title": "【自营】已接马 Plus  质保2小时 | 独享成品号 | 家宽手搓 | 可自动401找回 | 带RT | 仅反代使用",
+          "title": "【自营】已接马 Plus 质保2小时 | 独享成品号 | 家宽手搓 | 可自动401找回 | 带RT | 仅反代使用",
           "shop_count": 14,
           "offer_count": 15,
           "platform_count": 1,
           "min_price_cny": 10.59,
           "max_price_cny": 16.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 569,
+          "finite_stock_sum": 567,
           "primary_feature": "成品号"
         },
         {
@@ -1154,7 +1154,18 @@
           "min_price_cny": 27,
           "max_price_cny": 32.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 47,
+          "finite_stock_sum": 42,
+          "primary_feature": "成品号"
+        },
+        {
+          "title": "直登Codex已接马Plus月卡质保25天gmail越南实卡（超稳成品号）",
+          "shop_count": 14,
+          "offer_count": 14,
+          "platform_count": 1,
+          "min_price_cny": 59,
+          "max_price_cny": 75,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 276,
           "primary_feature": "成品号"
         }
       ]
@@ -1167,14 +1178,14 @@
       "min_price_cny": 0.07,
       "items": [
         {
-          "title": "老混合 gmail｜随机邮箱｜ 已过反重力验证 已经获取RT 适合冲ultar  （已经检测全部有效 11.30.日）",
-          "shop_count": 16,
-          "offer_count": 16,
+          "title": "老混合 gmail｜随机邮箱｜ 已过反重力验证 已经获取RT 适合冲ultar （已经检测全部有效 11.30.日）",
+          "shop_count": 18,
+          "offer_count": 18,
           "platform_count": 1,
           "min_price_cny": 36,
           "max_price_cny": 52.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 589,
+          "finite_stock_sum": 618,
           "primary_feature": "Token凭证"
         },
         {
@@ -1185,18 +1196,18 @@
           "min_price_cny": 0.65,
           "max_price_cny": 3.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 2010,
+          "finite_stock_sum": 2005,
           "primary_feature": "Token凭证"
         },
         {
-          "title": "【自营】已接马 Plus  质保2小时 | 独享成品号 | 家宽手搓 | 可自动401找回 | 带RT | 仅反代使用",
+          "title": "【自营】已接马 Plus 质保2小时 | 独享成品号 | 家宽手搓 | 可自动401找回 | 带RT | 仅反代使用",
           "shop_count": 14,
           "offer_count": 15,
           "platform_count": 1,
           "min_price_cny": 10.59,
           "max_price_cny": 16.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 569,
+          "finite_stock_sum": 567,
           "primary_feature": "Token凭证"
         },
         {
@@ -1207,7 +1218,18 @@
           "min_price_cny": 1.8,
           "max_price_cny": 2.38,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 28234,
+          "finite_stock_sum": 26125,
+          "primary_feature": "Token凭证"
+        },
+        {
+          "title": "G+p·t Free 成品号全格式 Outlook邮箱｜已接马｜可刷新 RT｜支持codex 反代",
+          "shop_count": 13,
+          "offer_count": 13,
+          "platform_count": 1,
+          "min_price_cny": 0.98,
+          "max_price_cny": 5.88,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 95,
           "primary_feature": "Token凭证"
         },
         {
@@ -1222,36 +1244,25 @@
           "primary_feature": "Token凭证"
         },
         {
-          "title": "G+p·t Free 成品号全格式 \tOutlook邮箱｜已接马｜可刷新 RT｜支持codex 反代",
-          "shop_count": 12,
-          "offer_count": 12,
+          "title": "微软邮箱长效-outlook/hotmail oauth2双令牌 refresh_token号 imap/graph",
+          "shop_count": 11,
+          "offer_count": 11,
           "platform_count": 1,
-          "min_price_cny": 0.98,
-          "max_price_cny": 5.88,
+          "min_price_cny": 0.07,
+          "max_price_cny": 0.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 94,
+          "finite_stock_sum": 4741,
           "primary_feature": "Token凭证"
         },
         {
-          "title": "Muse AI     10亿token     成品号  ~",
+          "title": "Muse AI 10亿token 成品号 ~",
           "shop_count": 11,
           "offer_count": 11,
           "platform_count": 1,
           "min_price_cny": 2.5,
           "max_price_cny": 11.8,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 183,
-          "primary_feature": "Token凭证"
-        },
-        {
-          "title": "微软邮箱长效-outlook/hotmail oauth2双令牌 refresh_token号 imap/graph",
-          "shop_count": 10,
-          "offer_count": 10,
-          "platform_count": 1,
-          "min_price_cny": 0.07,
-          "max_price_cny": 0.5,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 4310,
+          "finite_stock_sum": 221,
           "primary_feature": "Token凭证"
         },
         {
@@ -1276,13 +1287,13 @@
       "items": [
         {
           "title": "🚀🚀🚀【仅反代无账密】 codex PLUS/Team2X 已接马 仅提供sub2/cpa格式下载【请看商品简介】",
-          "shop_count": 20,
-          "offer_count": 20,
+          "shop_count": 19,
+          "offer_count": 19,
           "platform_count": 1,
           "min_price_cny": 6.63,
-          "max_price_cny": 19,
+          "max_price_cny": 20,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 6267,
+          "finite_stock_sum": 5782,
           "primary_feature": "反代凭证"
         },
         {
@@ -1293,18 +1304,18 @@
           "min_price_cny": 9.5,
           "max_price_cny": 16.2,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 1798,
+          "finite_stock_sum": 1790,
           "primary_feature": "反代凭证"
         },
         {
-          "title": "【自营】已接马 Plus  质保2小时 | 独享成品号 | 家宽手搓 | 可自动401找回 | 带RT | 仅反代使用",
+          "title": "【自营】已接马 Plus 质保2小时 | 独享成品号 | 家宽手搓 | 可自动401找回 | 带RT | 仅反代使用",
           "shop_count": 14,
           "offer_count": 15,
           "platform_count": 1,
           "min_price_cny": 10.59,
           "max_price_cny": 16.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 569,
+          "finite_stock_sum": 567,
           "primary_feature": "反代凭证"
         },
         {
@@ -1315,18 +1326,18 @@
           "min_price_cny": 9.95,
           "max_price_cny": 19.75,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 114,
+          "finite_stock_sum": 101,
           "primary_feature": "反代凭证"
         },
         {
-          "title": "G+p·t Free 成品号全格式 \tOutlook邮箱｜已接马｜可刷新 RT｜支持codex 反代",
-          "shop_count": 12,
-          "offer_count": 12,
+          "title": "G+p·t Free 成品号全格式 Outlook邮箱｜已接马｜可刷新 RT｜支持codex 反代",
+          "shop_count": 13,
+          "offer_count": 13,
           "platform_count": 1,
           "min_price_cny": 0.98,
           "max_price_cny": 5.88,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 94,
+          "finite_stock_sum": 95,
           "primary_feature": "反代凭证"
         },
         {
@@ -1368,7 +1379,7 @@
           "min_price_cny": 2.42,
           "max_price_cny": 7.2,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 6344,
+          "finite_stock_sum": 6303,
           "primary_feature": "cookies"
         }
       ]
@@ -1377,18 +1388,29 @@
       "name": "AI母号",
       "attr_code": "attr_delivery_format",
       "opt_code": "opt_mother",
-      "group_count": 1,
+      "group_count": 2,
       "min_price_cny": 30,
       "items": [
         {
           "title": "五席位team母号｜成品号 | 质保首登",
-          "shop_count": 13,
-          "offer_count": 16,
+          "shop_count": 8,
+          "offer_count": 9,
           "platform_count": 1,
           "min_price_cny": 30,
           "max_price_cny": 40,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 204,
+          "finite_stock_sum": 121,
+          "primary_feature": "AI母号"
+        },
+        {
+          "title": "🥨Claude 6.25X【质保订阅】封号不保（母号被封/被退也不保）",
+          "shop_count": 8,
+          "offer_count": 8,
+          "platform_count": 2,
+          "min_price_cny": 1139,
+          "max_price_cny": 1329,
+          "has_unlimited_stock": true,
+          "finite_stock_sum": 132,
           "primary_feature": "AI母号"
         }
       ]
@@ -1402,13 +1424,13 @@
       "items": [
         {
           "title": "Claude 成品 free cc普号注册号（教育谷歌）",
-          "shop_count": 8,
-          "offer_count": 8,
+          "shop_count": 9,
+          "offer_count": 9,
           "platform_count": 1,
           "min_price_cny": 3.36,
           "max_price_cny": 13.08,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 393,
+          "finite_stock_sum": 492,
           "primary_feature": "教育K12"
         }
       ]
@@ -1422,24 +1444,13 @@
       "items": [
         {
           "title": "🚀🚀🚀【仅反代无账密】 codex PLUS/Team2X 已接马 仅提供sub2/cpa格式下载【请看商品简介】",
-          "shop_count": 20,
-          "offer_count": 20,
+          "shop_count": 19,
+          "offer_count": 19,
           "platform_count": 1,
           "min_price_cny": 6.63,
-          "max_price_cny": 19,
+          "max_price_cny": 20,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 6267,
-          "primary_feature": "账密"
-        },
-        {
-          "title": "新车第二轮 10x team 3日20点踢 谷歌邮箱 给账号密码 炸车质保下单后1h",
-          "shop_count": 18,
-          "offer_count": 18,
-          "platform_count": 1,
-          "min_price_cny": 20,
-          "max_price_cny": 30,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 69,
+          "finite_stock_sum": 5782,
           "primary_feature": "账密"
         },
         {
@@ -1450,7 +1461,7 @@
           "min_price_cny": 59,
           "max_price_cny": 75,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 314,
+          "finite_stock_sum": 276,
           "primary_feature": "账密"
         },
         {
@@ -1461,7 +1472,7 @@
           "min_price_cny": 61,
           "max_price_cny": 70,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 47,
+          "finite_stock_sum": 44,
           "primary_feature": "账密"
         },
         {
@@ -1487,6 +1498,28 @@
           "primary_feature": "账密"
         },
         {
+          "title": "Team 10X | 长效非轮转🚗 |用到空间炸 | G邮箱 | 账密+2FA | 质保2H",
+          "shop_count": 11,
+          "offer_count": 11,
+          "platform_count": 1,
+          "min_price_cny": 36.94,
+          "max_price_cny": 45,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 125,
+          "primary_feature": "账密"
+        },
+        {
+          "title": "长效Team标准账号平替plus | 已接马 | 发账密2FA | 质保25天",
+          "shop_count": 11,
+          "offer_count": 11,
+          "platform_count": 1,
+          "min_price_cny": 40,
+          "max_price_cny": 60,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 37,
+          "primary_feature": "账密"
+        },
+        {
           "title": "【美卡渠道】Plus独享成品账号纯手工|质保首登|Codex未接|账密+2fa+邮箱链接 招代理",
           "shop_count": 10,
           "offer_count": 10,
@@ -1494,40 +1527,29 @@
           "min_price_cny": 19,
           "max_price_cny": 24.7,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 478,
+          "finite_stock_sum": 470,
           "primary_feature": "账密"
         },
         {
-          "title": "长效Team标准账号平替plus | 已接马 | 发账密2FA | 质保25天",
-          "shop_count": 10,
-          "offer_count": 10,
-          "platform_count": 1,
-          "min_price_cny": 40,
-          "max_price_cny": 50.23,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 43,
-          "primary_feature": "账密"
-        },
-        {
-          "title": "精品新开plus-未接🐎-账密2FA--质保30分钟首登",
+          "title": "直登Codex已接马Plus月卡质保30天gmail越南实卡（超稳成品号）",
           "shop_count": 9,
           "offer_count": 9,
           "platform_count": 1,
-          "min_price_cny": 13,
-          "max_price_cny": 21,
+          "min_price_cny": 66,
+          "max_price_cny": 80,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 27,
+          "finite_stock_sum": 74,
           "primary_feature": "账密"
         },
         {
-          "title": "Team 10X | 长效非轮转🚗 |用到空间炸 | G邮箱 | 账密+2FA | 质保2H",
-          "shop_count": 9,
-          "offer_count": 9,
+          "title": "G free账号【已接马】【独立邮箱-邮箱四段账密】【2fa】codex 10个起拍【大量购买请联系客服】",
+          "shop_count": 8,
+          "offer_count": 11,
           "platform_count": 1,
-          "min_price_cny": 36.94,
-          "max_price_cny": 45,
+          "min_price_cny": 0.68,
+          "max_price_cny": 5.85,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 79,
+          "finite_stock_sum": 16963,
           "primary_feature": "账密"
         }
       ]
@@ -1547,7 +1569,7 @@
           "min_price_cny": 159.5,
           "max_price_cny": 195,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 72,
+          "finite_stock_sum": 68,
           "primary_feature": "卡密"
         }
       ]
@@ -1556,62 +1578,51 @@
       "name": "CDK",
       "attr_code": "attr_delivery_format",
       "opt_code": "opt_delivery_cdk",
-      "group_count": 11,
+      "group_count": 12,
       "min_price_cny": 1,
       "items": [
         {
           "title": "🔥 CDK 美+1codex 短效单次接马 自动化codex绑定 PLUS接马codex接马 在有效期内可以二次验证",
-          "shop_count": 30,
-          "offer_count": 39,
+          "shop_count": 31,
+          "offer_count": 40,
           "platform_count": 1,
           "min_price_cny": 1,
           "max_price_cny": 3.16,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 22554,
+          "finite_stock_sum": 23300,
           "primary_feature": "CDK"
         },
         {
           "title": "【官方充值】Codex Plus [菲区] CDK 质保订阅30天",
-          "shop_count": 26,
-          "offer_count": 34,
+          "shop_count": 27,
+          "offer_count": 36,
           "platform_count": 1,
           "min_price_cny": 108,
           "max_price_cny": 159.84,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 5071,
+          "finite_stock_sum": 5054,
           "primary_feature": "CDK"
         },
         {
           "title": "【菲区】卡充Codex Pro 20x （$200） CDK 官网正规充值",
-          "shop_count": 16,
-          "offer_count": 16,
+          "shop_count": 17,
+          "offer_count": 17,
           "platform_count": 1,
           "min_price_cny": 1000,
           "max_price_cny": 1200,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 160,
+          "finite_stock_sum": 170,
           "primary_feature": "CDK"
         },
         {
           "title": "Gemini pro CDK 3个月（存在掉订阅风险）（只保证开通催进度的不售后哦）",
-          "shop_count": 15,
-          "offer_count": 15,
+          "shop_count": 16,
+          "offer_count": 16,
           "platform_count": 1,
           "min_price_cny": 7,
-          "max_price_cny": 15,
+          "max_price_cny": 18,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 4340,
-          "primary_feature": "CDK"
-        },
-        {
-          "title": "IOS渠道Codex Pro100 CDK 官方正规充值 【质保订阅30天】",
-          "shop_count": 13,
-          "offer_count": 13,
-          "platform_count": 1,
-          "min_price_cny": 595,
-          "max_price_cny": 720,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 24,
+          "finite_stock_sum": 4500,
           "primary_feature": "CDK"
         },
         {
@@ -1622,7 +1633,7 @@
           "min_price_cny": 4.5,
           "max_price_cny": 9.38,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 5706,
+          "finite_stock_sum": 5681,
           "primary_feature": "CDK"
         },
         {
@@ -1633,18 +1644,18 @@
           "min_price_cny": 2.42,
           "max_price_cny": 7.2,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 6344,
+          "finite_stock_sum": 6303,
           "primary_feature": "CDK"
         },
         {
-          "title": "Gemini Pro  3个月会员自动开通CDK 包绑卡订阅 1次",
+          "title": "Gemini Pro 3个月会员自动开通CDK 包绑卡订阅 1次",
           "shop_count": 10,
           "offer_count": 10,
           "platform_count": 1,
           "min_price_cny": 11,
           "max_price_cny": 16,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 59418,
+          "finite_stock_sum": 59082,
           "primary_feature": "CDK"
         },
         {
@@ -1655,18 +1666,29 @@
           "min_price_cny": 114,
           "max_price_cny": 146.9,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 2619,
+          "finite_stock_sum": 2585,
           "primary_feature": "CDK"
         },
         {
-          "title": "（一次性）稳定 Gmail/Google/Youtube 接ma 全球接马 高成功率 cdk发货 1分钟重置【自主换号】",
-          "shop_count": 8,
-          "offer_count": 8,
+          "title": "IOS渠道Codex Pro100 CDK 官方正规充值 【质保订阅30天】",
+          "shop_count": 10,
+          "offer_count": 10,
           "platform_count": 1,
-          "min_price_cny": 1.63,
-          "max_price_cny": 4.2,
+          "min_price_cny": 595,
+          "max_price_cny": 720,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 187,
+          "finite_stock_sum": 16,
+          "primary_feature": "CDK"
+        },
+        {
+          "title": "【官方充值】Codex Go [菲区] CDK 质保订阅30天",
+          "shop_count": 8,
+          "offer_count": 9,
+          "platform_count": 1,
+          "min_price_cny": 34,
+          "max_price_cny": 46,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 513,
           "primary_feature": "CDK"
         }
       ]
@@ -1677,51 +1699,40 @@
       "name": "Muse AI",
       "attr_code": "attr_agent",
       "opt_code": "opt_agent_museai",
-      "group_count": 4,
+      "group_count": 3,
       "min_price_cny": 0.8,
       "items": [
         {
           "title": "Muse成品号（icloud邮箱）",
-          "shop_count": 11,
-          "offer_count": 11,
+          "shop_count": 12,
+          "offer_count": 12,
           "platform_count": 1,
           "min_price_cny": 0.8,
           "max_price_cny": 4.9,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 10547,
+          "finite_stock_sum": 11343,
           "primary_feature": "Muse AI"
         },
         {
-          "title": "Muse AI     10亿token     成品号  ~",
+          "title": "Muse AI 10亿token 成品号 ~",
           "shop_count": 11,
           "offer_count": 11,
           "platform_count": 1,
           "min_price_cny": 2.5,
           "max_price_cny": 11.8,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 183,
-          "primary_feature": "Muse AI"
-        },
-        {
-          "title": "VISA $0卡4859:禁谷歌/KIRO/G奥特曼/muse/PP/iOS!激活无售后⁠",
-          "shop_count": 10,
-          "offer_count": 10,
-          "platform_count": 1,
-          "min_price_cny": 2.5,
-          "max_price_cny": 3.75,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 2610,
+          "finite_stock_sum": 221,
           "primary_feature": "Muse AI"
         },
         {
           "title": "没技术勿拍 Meta/Muse 接马 美+1【自动换号】2-4天",
-          "shop_count": 8,
-          "offer_count": 11,
+          "shop_count": 9,
+          "offer_count": 12,
           "platform_count": 1,
           "min_price_cny": 1.3,
           "max_price_cny": 5.7,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 4440,
+          "finite_stock_sum": 4867,
           "primary_feature": "Muse AI"
         }
       ]
@@ -1730,18 +1741,18 @@
       "name": "Codex",
       "attr_code": "attr_agent",
       "opt_code": "opt_agent_codex",
-      "group_count": 11,
+      "group_count": 12,
       "min_price_cny": 1.15,
       "items": [
         {
           "title": "【官方充值】Codex Plus [菲区] CDK 质保订阅30天",
-          "shop_count": 26,
-          "offer_count": 34,
+          "shop_count": 27,
+          "offer_count": 36,
           "platform_count": 1,
           "min_price_cny": 108,
           "max_price_cny": 159.84,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 5071,
+          "finite_stock_sum": 5054,
           "primary_feature": "Codex"
         },
         {
@@ -1752,51 +1763,51 @@
           "min_price_cny": 14.4,
           "max_price_cny": 34,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 224,
+          "finite_stock_sum": 218,
           "primary_feature": "Codex"
         },
         {
           "title": "【菲区】卡充Codex Pro 20x （$200） CDK 官网正规充值",
-          "shop_count": 16,
-          "offer_count": 16,
+          "shop_count": 17,
+          "offer_count": 17,
           "platform_count": 1,
           "min_price_cny": 1000,
           "max_price_cny": 1200,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 160,
+          "finite_stock_sum": 170,
           "primary_feature": "Codex"
         },
         {
           "title": "【官方充值】Codex 250额度 非Api",
-          "shop_count": 13,
-          "offer_count": 13,
+          "shop_count": 14,
+          "offer_count": 14,
           "platform_count": 3,
-          "min_price_cny": 69.46,
+          "min_price_cny": 69.44,
           "max_price_cny": 90,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 440,
-          "primary_feature": "Codex"
-        },
-        {
-          "title": "IOS渠道Codex Pro100 CDK 官方正规充值 【质保订阅30天】",
-          "shop_count": 13,
-          "offer_count": 13,
-          "platform_count": 1,
-          "min_price_cny": 595,
-          "max_price_cny": 720,
-          "has_unlimited_stock": false,
-          "finite_stock_sum": 24,
+          "finite_stock_sum": 475,
           "primary_feature": "Codex"
         },
         {
           "title": "【官方充值】Codex 500额度 非Api",
-          "shop_count": 12,
-          "offer_count": 12,
+          "shop_count": 13,
+          "offer_count": 13,
           "platform_count": 3,
           "min_price_cny": 142,
           "max_price_cny": 175,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 289,
+          "finite_stock_sum": 328,
+          "primary_feature": "Codex"
+        },
+        {
+          "title": "【官方充值】Codex 1000额度 非Api",
+          "shop_count": 12,
+          "offer_count": 12,
+          "platform_count": 3,
+          "min_price_cny": 259.99,
+          "max_price_cny": 423,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 154,
           "primary_feature": "Codex"
         },
         {
@@ -1829,18 +1840,29 @@
           "min_price_cny": 19,
           "max_price_cny": 24.7,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 478,
+          "finite_stock_sum": 470,
           "primary_feature": "Codex"
         },
         {
-          "title": "【官方充值】Codex 1000额度 非Api",
+          "title": "IOS渠道Codex Pro100 CDK 官方正规充值 【质保订阅30天】",
           "shop_count": 10,
           "offer_count": 10,
-          "platform_count": 2,
-          "min_price_cny": 275,
-          "max_price_cny": 423,
+          "platform_count": 1,
+          "min_price_cny": 595,
+          "max_price_cny": 720,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 110,
+          "finite_stock_sum": 16,
+          "primary_feature": "Codex"
+        },
+        {
+          "title": "【官方充值】Codex Go [菲区] CDK 质保订阅30天",
+          "shop_count": 8,
+          "offer_count": 9,
+          "platform_count": 1,
+          "min_price_cny": 34,
+          "max_price_cny": 46,
+          "has_unlimited_stock": false,
+          "finite_stock_sum": 513,
           "primary_feature": "Codex"
         },
         {
@@ -1851,7 +1873,7 @@
           "min_price_cny": 21,
           "max_price_cny": 25.2,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 759,
+          "finite_stock_sum": 750,
           "primary_feature": "Codex"
         }
       ]
@@ -1864,25 +1886,25 @@
       "min_price_cny": 4.5,
       "items": [
         {
-          "title": "反重力antigravity 24小时自助代过  不能过谷歌登陆二维码，在拍错直接不退款（只过反重力扫码）",
-          "shop_count": 26,
-          "offer_count": 26,
+          "title": "反重力antigravity 24小时自助代过 不能过谷歌登陆二维码，在拍错直接不退款（只过反重力扫码）",
+          "shop_count": 29,
+          "offer_count": 29,
           "platform_count": 1,
           "min_price_cny": 5,
           "max_price_cny": 35,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 77730,
+          "finite_stock_sum": 86465,
           "primary_feature": "Antigravity"
         },
         {
-          "title": "老混合 gmail｜随机邮箱｜ 已过反重力验证 已经获取RT 适合冲ultar  （已经检测全部有效 11.30.日）",
-          "shop_count": 16,
-          "offer_count": 16,
+          "title": "老混合 gmail｜随机邮箱｜ 已过反重力验证 已经获取RT 适合冲ultar （已经检测全部有效 11.30.日）",
+          "shop_count": 18,
+          "offer_count": 18,
           "platform_count": 1,
           "min_price_cny": 36,
           "max_price_cny": 52.5,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 589,
+          "finite_stock_sum": 618,
           "primary_feature": "Antigravity"
         },
         {
@@ -1893,7 +1915,7 @@
           "min_price_cny": 4.5,
           "max_price_cny": 9.38,
           "has_unlimited_stock": false,
-          "finite_stock_sum": 5706,
+          "finite_stock_sum": 5681,
           "primary_feature": "Antigravity"
         },
         {
@@ -1915,7 +1937,7 @@
           "min_price_cny": 159,
           "max_price_cny": 186,
           "has_unlimited_stock": true,
-          "finite_stock_sum": 5145,
+          "finite_stock_sum": 5143,
           "primary_feature": "Antigravity"
         }
       ]
